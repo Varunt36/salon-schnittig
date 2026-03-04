@@ -1,0 +1,29 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mensCutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0e7d8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#e8dfc8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d9cdb8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#mensCutGrad)"/>
+  
+  <!-- Head silhouette -->
+  <circle cx="400" cy="220" r="90" fill="#2d5a4e" opacity="0.25"/>
+  
+  <!-- Hair styling -->
+  <path d="M 320 160 Q 310 140 320 100 Q 340 80 360 90" stroke="#2d5a4e" stroke-width="6" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 360 140 Q 350 110 370 80 Q 390 70 410 85" stroke="#2d5a4e" stroke-width="6" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 400 135 Q 390 100 415 75 Q 440 65 455 90" stroke="#2d5a4e" stroke-width="6" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 440 150 Q 435 115 460 90 Q 485 75 500 100" stroke="#2d5a4e" stroke-width="6" fill="none" opacity="0.5" stroke-linecap="round"/>
+  
+  <!-- Decorative line -->
+  <line x1="250" y1="380" x2="550" y2="380" stroke="#d4af37" stroke-width="2" opacity="0.4"/>
+  
+  <!-- Text -->
+  <text x="400" y="480" font-size="42" font-family="'Cormorant Garamond', serif" fill="#2d5a4e" text-anchor="middle" font-weight="300">
+    Men's Styling
+  </text>
+</svg>

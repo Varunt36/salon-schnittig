@@ -1,0 +1,27 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="womensCutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8dfc8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f5f0e8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d9cdb8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#womensCutGrad)"/>
+  
+  <!-- Hair silhouette -->
+  <ellipse cx="400" cy="280" rx="120" ry="160" fill="#4a8074" opacity="0.3"/>
+  
+  <!-- Hair detail lines -->
+  <path d="M 320 150 Q 330 200 320 300" stroke="#2d5a4e" stroke-width="4" fill="none" opacity="0.4"/>
+  <path d="M 350 140 Q 360 210 350 320" stroke="#2d5a4e" stroke-width="4" fill="none" opacity="0.35"/>
+  <path d="M 400 120 Q 410 220 400 340" stroke="#2d5a4e" stroke-width="5" fill="none" opacity="0.4"/>
+  <path d="M 450 135 Q 460 215 450 330" stroke="#2d5a4e" stroke-width="4" fill="none" opacity="0.35"/>
+  <path d="M 480 160 Q 490 230 480 310" stroke="#2d5a4e" stroke-width="4" fill="none" opacity="0.4"/>
+  
+  <!-- Text -->
+  <text x="400" y="500" font-size="42" font-family="'Cormorant Garamond', serif" fill="#2d5a4e" text-anchor="middle" font-weight="300">
+    Women's Haircut
+  </text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="highlightsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff8e7;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f5e6d3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8d4ba;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#highlightsGrad)"/>
+  
+  <!-- Hair strands with highlights -->
+  <path d="M 320 150 L 340 450" stroke="#d4af37" stroke-width="8" opacity="0.8"/>
+  <path d="M 360 140 L 375 460" stroke="#4a8074" stroke-width="6" opacity="0.5"/>
+  <path d="M 400 120 L 410 480" stroke="#d4af37" stroke-width="8" opacity="0.75"/>
+  <path d="M 440 135 L 455 470" stroke="#4a8074" stroke-width="6" opacity="0.45"/>
+  <path d="M 480 155 L 500 450" stroke="#d4af37" stroke-width="8" opacity="0.8"/>
+  
+  <!-- Gloss effect -->
+  <ellipse cx="380" cy="250" rx="30" ry="80" fill="white" opacity="0.3"/>
+  <ellipse cx="450" cy="300" rx="25" ry="70" fill="white" opacity="0.25"/>
+  
+  <!-- Text -->
+  <text x="400" y="530" font-size="42" font-family="'Cormorant Garamond', serif" fill="#2d5a4e" text-anchor="middle" font-weight="300">
+    Highlights
+  </text>
+</svg>

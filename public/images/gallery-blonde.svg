@@ -1,0 +1,31 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blondeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff8e7;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffe6c0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5d9a1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#blondeGrad)"/>
+  
+  <!-- Hair transformation visual -->
+  <ellipse cx="400" cy="280" rx="110" ry="150" fill="#d4af37" opacity="0.4"/>
+  
+  <!-- Hair strands showing shine -->
+  <path d="M 320 160 Q 330 250 330 400" stroke="#f0e6d2" stroke-width="7" opacity="0.8"/>
+  <path d="M 360 150 Q 370 260 370 420" stroke="#fef3e5" stroke-width="6" opacity="0.7"/>
+  <path d="M 400 140 Q 410 270 410 430" stroke="#fff8e7" stroke-width="8" opacity="0.9"/>
+  <path d="M 440 150 Q 450 260 450 420" stroke="#fef3e5" stroke-width="6" opacity="0.7"/>
+  <path d="M 480 160 Q 490 250 490 400" stroke="#f0e6d2" stroke-width="7" opacity="0.8"/>
+  
+  <!-- Blonde glow/shine effects -->
+  <ellipse cx="390" cy="280" rx="35" ry="90" fill="white" opacity="0.25"/>
+  <ellipse cx="420" cy="300" rx="30" ry="85" fill="white" opacity="0.2"/>
+  
+  <!-- Text -->
+  <text x="400" y="520" font-size="42" font-family="'Cormorant Garamond', serif" fill="#2d5a4e" text-anchor="middle" font-weight="300">
+    Blonde Transformation
+  </text>
+</svg>

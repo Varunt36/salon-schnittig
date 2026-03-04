@@ -1,0 +1,35 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="treatmentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8dfc8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f0e7d8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c9a961;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#treatmentGrad)"/>
+  
+  <!-- Relaxing spa treatment visual -->
+  <!-- Head -->
+  <circle cx="400" cy="200" r="80" fill="#2d5a4e" opacity="0.25"/>
+  
+  <!-- Water/treatment drops -->
+  <path d="M 350 150 Q 350 180 360 200" stroke="#4a8074" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 380 140 Q 380 170 390 200" stroke="#4a8074" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 410 140 Q 410 175 420 200" stroke="#4a8074" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 440 150 Q 440 180 450 200" stroke="#4a8074" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+  
+  <!-- Treatment glow -->
+  <circle cx="400" cy="200" r="100" fill="none" stroke="#d4af37" stroke-width="2" opacity="0.4"/>
+  
+  <!-- Small moisture drops -->
+  <circle cx="320" cy="280" r="4" fill="#4a8074" opacity="0.4"/>
+  <circle cx="480" cy="300" r="4" fill="#4a8074" opacity="0.35"/>
+  <circle cx="350" cy="350" r="5" fill="#4a8074" opacity="0.3"/>
+  
+  <!-- Text -->
+  <text x="400" y="520" font-size="42" font-family="'Cormorant Garamond', serif" fill="#2d5a4e" text-anchor="middle" font-weight="300">
+    Hair Treatment
+  </text>
+</svg>
